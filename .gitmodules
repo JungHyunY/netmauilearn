@@ -1,3 +1,7 @@
 [submodule "mkxp-z"]
 	path = mkxp-z
 	url = https://github.com/mkxp-z/mkxp-z
+[submodule "libs/SDL2"]
+	path = libs/SDL2
+	url = https://github.com/mkxp-z/SDL
+	branch = mkxp-z-2.28.1
